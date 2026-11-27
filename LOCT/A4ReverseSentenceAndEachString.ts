@@ -14,6 +14,7 @@ class ReverseSentenceAndEachString {
       for (let j = word.length - 1; j >= 0; j--) {
         reverseString += word.charAt(j);
       }
+      result += reverseString + " ";
     }
     return result;
   }
